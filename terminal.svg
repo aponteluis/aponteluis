@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="560" height="514" viewBox="0 0 560 514" role="img" aria-labelledby="title">
+<title id="title">quiensoy</title>
+<style>
+  text { font: 14px "JetBrains Mono", "JetBrainsMono Nerd Font Mono", ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace; fill: #d4d4d4; }
+  .dir, .k { fill: #8a8a8a; }
+  .sign { fill: #ececec; }
+  /* --i is the block number: it sets the line and the turn. --x counts extra answer lines above the block */
+  .b { transform: translateY(calc(var(--i) * 36px + var(--x, 0) * 18px)); }
+  .p, .o { opacity: 0; animation: show 0s forwards; }
+  .p { animation-delay: calc(var(--i) * 2.3s + .3s); }
+  .o { animation-delay: calc(var(--i) * 2.3s + 1.8s); }
+  /* --n is the number of letters typed */
+  .t { clip-path: inset(0 100% 0 0); animation: type 1s steps(var(--n)) forwards; animation-delay: calc(var(--i) * 2.3s + .6s); }
+  .cur { opacity: 0; animation: blink 1s step-end infinite; animation-delay: calc(var(--i) * 2.3s + .3s); }
+  @keyframes show { to { opacity: 1; } }
+  @keyframes type { to { clip-path: inset(0 0 0 0); } }
+  @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .p, .o, .t, .cur { animation: none; opacity: 1; clip-path: none; }
+  }
+</style>
+<rect width="100%" height="100%" rx="6" fill="#101010" stroke="#2a2a2a"/>
+
+<g class="b" style="--i:0">
+  <text x="20" y="28" class="p"><tspan class="dir">~</tspan><tspan class="sign"> $</tspan></text>
+  <text x="54" y="28" class="t" style="--n:9">fastfetch</text>
+  <g class="o">
+    <!--  un tspan, 14 para que no se corrompa, luego checo -->
+    <text y="28" class="k">
+      <tspan x="20" dy="18">      ...#####...</tspan>
+      <tspan x="20" dy="14">    .#############.</tspan>
+      <tspan x="20" dy="14">  .#################.</tspan>
+      <tspan x="20" dy="14"> .###   '''''''   ###.</tspan>
+      <tspan x="20" dy="14"> ####             ####</tspan>
+      <tspan x="20" dy="14">####'             '####</tspan>
+      <tspan x="20" dy="14">####               ####</tspan>
+      <tspan x="20" dy="14">####               ####</tspan>
+      <tspan x="20" dy="14">#####             #####</tspan>
+      <tspan x="20" dy="14"> #####.         .#####</tspan>
+      <tspan x="20" dy="14"> '## '###     #######'</tspan>
+      <tspan x="20" dy="14">  '##         ######'</tspan>
+      <tspan x="20" dy="14">    '####     ####'</tspan>
+      <tspan x="20" dy="14">      '''     '''</tspan>
+    </text>
+    <!-- un tspan por linea, dy a 27 da como el espacio en terminal-->
+    <text y="28">
+      <tspan x="238" dy="18"><tspan class="k">apo</tspan>@<tspan class="k">github</tspan></tspan>
+      <tspan x="238" dy="18">----------</tspan>
+      <tspan x="238" dy="18"><tspan class="k">OS</tspan>: OsHub x86_64</tspan>
+      <tspan x="238" dy="18"><tspan class="k">Host</tspan>: Pacman Inspiron 2017</tspan>
+      <tspan x="238" dy="18"><tspan class="k">Kernel</tspan>: Git 4.2 LT</tspan>
+      <tspan x="238" dy="18"><tspan class="k">DE</tspan>: LXApo</tspan>
+      <tspan x="238" dy="18"><tspan class="k">Shell</tspan>: feh</tspan>
+      <tspan x="238" dy="18"><tspan class="k">Terminal</tspan>: giterminal</tspan>
+      <tspan x="238" dy="18"><tspan class="k">Theme</tspan>: MonoDark</tspan>
+      <tspan x="238" dy="18"><tspan class="k">Icons</tspan>: br eeze-dark</tspan>
+      <tspan x="238" dy="18"><tspan class="k">Font</tspan>: JetBrainsMono Nerd Font</tspan>
+      <tspan x="238" dy="18"><tspan class="k">CPU</tspan>: APO Core i5-4570 @ 3.60 GHz</tspan>
+      <tspan x="238" dy="18"><tspan class="k">GPU</tspan>: APO HD Graphics 4600</tspan>
+      <tspan x="238" dy="18"><tspan class="k">Memory</tspan>: 8 GB</tspan>
+      <tspan x="238" dy="27"><tspan class="k">Name</tspan>: Aponte Luis</tspan>
+      <tspan x="238" dy="27"><tspan class="k">GitHub</tspan>: aponteluis</tspan>
+      <tspan x="238" dy="18"><tspan class="k">Email</tspan>: aponte.lo@outlook.com</tspan>
+      <tspan x="238" dy="27"><tspan fill="#262626">███</tspan><tspan fill="#3a3a3a">███</tspan><tspan fill="#4e4e4e">███</tspan><tspan fill="#626262">███</tspan><tspan fill="#767676">███</tspan><tspan fill="#8a8a8a">███</tspan><tspan fill="#b2b2b2">███</tspan><tspan fill="#d4d4d4">███</tspan></tspan>
+    </text>
+  </g>
+</g>
+
+<!-- todo: agregar cartas por cada 18, cambiar próximo -->
+<g transform="translate(0 342)">
+
+<g class="b" style="--i:1">
+  <text x="20" y="28" class="p"><tspan class="dir">~</tspan><tspan class="sign"> $</tspan></text>
+  <text x="54" y="28" class="t" style="--n:26">echo hola, soy Aponte Luis</text>
+  <text x="20" y="46" class="o">hola, soy Aponte Luis</text>
+</g>
+
+<g class="b" style="--i:2">
+  <text x="20" y="28" class="p"><tspan class="dir">~</tspan><tspan class="sign"> $</tspan></text>
+  <text x="54" y="28" class="t" style="--n:16">cat sobre-mi.txt</text>
+  <text y="28" class="o"><tspan x="20" dy="18">Uso mi tiempo libre en proyectos pequeños y personales,</tspan><tspan x="20" dy="18">con enfoque crítico.</tspan></text>
+</g>
+
+<g class="b" style="--i:3;--x:1">
+  <text x="20" y="28" class="p"><tspan class="dir">~</tspan><tspan class="sign"> $</tspan></text>
+  <rect x="54" y="15" width="8" height="16" fill="#d4d4d4" class="cur"/>
+</g>
+
+</g>
+</svg>
