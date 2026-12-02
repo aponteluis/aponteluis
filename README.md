@@ -4,5 +4,5 @@
 </picture>
 
 <!-- despues de editar terminal.svg, reahcerlo para el modo claro:
-sed '/<style>/,/<\/style>/{s/#101010/#f6f6f6/;s/#2a2a2a/#d0d0d0/;s/#d4d4d4/#2a2a2a/;s/#8a8a8a/#6c6c6c/;s/#ececec/#101010/}' terminal.svg > terminal-light.svg
+sed '/<style>/,/<\/style>/{s/#151b23/#f6f8fa/;s/#f0f6fc/#1f2328/;s/#9198a1/#59636e/}' terminal.svg > terminal-light.svg
 -->
