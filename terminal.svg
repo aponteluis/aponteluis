@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="560" height="514" viewBox="0 0 560 514" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="640" height="514" viewBox="0 0 640 514" role="img" aria-labelledby="title">
 <title id="title">quiensoy</title>
 <style>
-  text { font: 14px "JetBrains Mono", "JetBrainsMono Nerd Font Mono", ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace; fill: #d4d4d4; }
+  text { font: 14px "JetBrains Mono", "JetBrainsMono Nerd Font Mono", ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace; }
+  .bg { fill: #101010; stroke: #2a2a2a; }
+  text, .cur { fill: #d4d4d4; }
   .dir, .k { fill: #8a8a8a; }
   .sign { fill: #ececec; }
   /* --i is the block number: it sets the line and the turn. --x counts extra answer lines above the block */
@@ -19,7 +21,7 @@
     .p, .o, .t, .cur { animation: none; opacity: 1; clip-path: none; }
   }
 </style>
-<rect width="100%" height="100%" rx="6" fill="#101010" stroke="#2a2a2a"/>
+<rect width="100%" height="100%" rx="6" class="bg"/>
 
 <g class="b" style="--i:0">
   <text x="20" y="28" class="p"><tspan class="dir">~</tspan><tspan class="sign"> $</tspan></text>
@@ -53,7 +55,7 @@
       <tspan x="238" dy="18"><tspan class="k">Shell</tspan>: feh</tspan>
       <tspan x="238" dy="18"><tspan class="k">Terminal</tspan>: giterminal</tspan>
       <tspan x="238" dy="18"><tspan class="k">Theme</tspan>: MonoDark</tspan>
-      <tspan x="238" dy="18"><tspan class="k">Icons</tspan>: br eeze-dark</tspan>
+      <tspan x="238" dy="18"><tspan class="k">Icons</tspan>: breeze-dark</tspan>
       <tspan x="238" dy="18"><tspan class="k">Font</tspan>: JetBrainsMono Nerd Font</tspan>
       <tspan x="238" dy="18"><tspan class="k">CPU</tspan>: APO Core i5-4570 @ 3.60 GHz</tspan>
       <tspan x="238" dy="18"><tspan class="k">GPU</tspan>: APO HD Graphics 4600</tspan>
@@ -71,8 +73,8 @@
 
 <g class="b" style="--i:1">
   <text x="20" y="28" class="p"><tspan class="dir">~</tspan><tspan class="sign"> $</tspan></text>
-  <text x="54" y="28" class="t" style="--n:26">echo hola, soy Aponte Luis</text>
-  <text x="20" y="46" class="o">hola, soy Aponte Luis</text>
+  <text x="54" y="28" class="t" style="--n:26">echo Hola, soy Aponte Luis</text>
+  <text x="20" y="46" class="o">Hola, soy Aponte Luis</text>
 </g>
 
 <g class="b" style="--i:2">
@@ -83,7 +85,7 @@
 
 <g class="b" style="--i:3;--x:1">
   <text x="20" y="28" class="p"><tspan class="dir">~</tspan><tspan class="sign"> $</tspan></text>
-  <rect x="54" y="15" width="8" height="16" fill="#d4d4d4" class="cur"/>
+  <rect x="54" y="15" width="8" height="16" class="cur"/>
 </g>
 
 </g>
